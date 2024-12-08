@@ -758,28 +758,7 @@ table.MsoTableGrid
 	mso-font-kerning:1.0pt;
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
-</style>
-<![endif]-->
-</head>
 
-<body lang=EN-IN style='tab-interval:36.0pt;word-wrap:break-word'>
-<!--StartFragment-->
-
-
-S No | NAME | Roll No | USN No | Ph No | Email Id
--- | -- | -- | -- | -- | --
-1 | Pooja Basappa   Divatagi | 1552 | 01fe24bec318 | 9483152880 | 01fe24bec318@kletech.ac.in
-2 | Renuka Guddappa   Udagatti | 1569 | 01fe24bev033 | 8792697963 | 01fe24bev033@kletech.ac.in
-3 | Vidya Basanagouda   Policepatil | 1553 | 01fe24bec319 | 8217604363 | 01fe24bec319@kletech.ac.in
-4 | Swastik Savanur | 1544 | 01fe24bec306 | 7795461608 | 01fe24bec306@kletech.ac.in
-5 | Touseef Saidusab   Baragi | 1549 | 01fe24bec314 | 8660808230 | 01fe24bec314@kletech.ac.in
-
-
-
-<!--EndFragment-->
-</body>
-
-</html>
 
 
 
